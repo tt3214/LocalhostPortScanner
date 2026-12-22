@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>LocalhostPortScanner</AssemblyName>
+    <RootNamespace>LocalhostPortScanner</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Localhost Port Scanner</Product>
+    <Description>Probes ports on this PC and shows which program answers, with a title or banner.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
